@@ -39,6 +39,27 @@ Connect the dots to form a single closed loop. Each numbered cell indicates how 
 - `ai-assistant/` — Python AI chat service.
 - `design/` — game design diagrams and notes.
 
+## Configuration
+
+Copy `ai-assistant/.env.example` to `ai-assistant/.env`.
+Set `OPENAI_API_KEY` to enable the AI assistant.
+
+The Docker setup expects a PostgreSQL database named `gamestudio`
+on the host machine, accessible from Docker through
+`host.docker.internal:5432`.
+
+Database credentials default to `postgres` / `postgres` and can be
+overridden using `SPRING_DATASOURCE_USERNAME` and
+`SPRING_DATASOURCE_PASSWORD` in the shell or a root `.env` file.
+
+Start the services:
+
+```bash
+docker compose up --build
+```
+
+Open http://localhost:3000.
+
 ## About
 
 Developed by Dmytro Sanzharivskyi as a project at TUKE.
