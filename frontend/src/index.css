@@ -1,0 +1,256 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  min-height: 100%;
+}
+
+html {
+  scrollbar-width: thin;
+  scrollbar-color: #ffffff1a #080810;
+}
+html::-webkit-scrollbar       { width: 6px; }
+html::-webkit-scrollbar-track { background: #080810; }
+html::-webkit-scrollbar-thumb { background: #ffffff1a; border-radius: 999px; }
+
+.gs-panel-entrance {
+  animation: panelRise 0.42s ease both;
+}
+
+.gs-hub-shell {
+  animation: hubScaleIn 0.28s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.board-shell {
+  animation: boardFloatIn 0.48s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  transform-origin: center;
+}
+
+.board-editor-grid-cell {
+  font-size: clamp(0.55rem, 2.2vw, 0.875rem);
+  line-height: 1;
+}
+
+.hint,
+.edge-stroke {
+  transition: opacity 160ms ease, stroke 180ms ease, stroke-width 180ms ease;
+}
+
+.edge-h:hover .hint,
+.edge-v:hover .hint {
+  opacity: 0.45 !important;
+}
+
+.edge-stroke-highlight {
+  animation: edgeFlash 0.56s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.live-dot {
+  height: 0.5rem;
+  width: 0.5rem;
+  border-radius: 999px;
+  background: rgb(75 85 99 / 0.9);
+  transition: background-color 300ms ease, box-shadow 300ms ease, transform 300ms ease;
+}
+
+.live-dot-active {
+  background: rgb(74 222 128 / 1);
+  box-shadow: 0 0 0 0 rgb(74 222 128 / 0.45);
+  animation: livePulse 1s ease-out;
+}
+
+.gs-toast {
+  transform-origin: top right;
+  will-change: transform, opacity, filter;
+}
+
+.gs-toast-enter {
+  animation: toastDropIn 0.34s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.gs-toast-exit {
+  animation: toastFadeOut 0.28s cubic-bezier(0.4, 0, 1, 1) both;
+}
+
+.gs-toast-orb {
+  box-shadow: 0 0 14px currentColor;
+  animation: toastOrbPulse 2.4s ease-in-out infinite;
+}
+
+.gs-toast-progress > div {
+  animation-name: toastProgress;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+.ai-helper-callout {
+  animation: aiCalloutEnter 0.44s cubic-bezier(0.16, 1, 0.3, 1) both,
+    aiCalloutFloat 3.6s ease-in-out 0.44s infinite;
+}
+
+.ai-helper-button {
+  position: relative;
+}
+
+.ai-helper-button::after {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  border-radius: 999px;
+  border: 1px solid rgba(124, 92, 252, 0.5);
+  animation: aiButtonPulse 2.4s ease-out infinite;
+}
+
+.shake {
+  animation: shake 0.35s ease;
+}
+
+@keyframes panelRise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes boardFloatIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes hubScaleIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes edgeFlash {
+  0% {
+    opacity: 0.35;
+    filter: drop-shadow(0 0 0 rgba(167, 139, 250, 0));
+  }
+  45% {
+    opacity: 1;
+    filter: drop-shadow(0 0 10px rgba(167, 139, 250, 0.55));
+  }
+  100% {
+    opacity: 1;
+    filter: drop-shadow(0 0 0 rgba(167, 139, 250, 0));
+  }
+}
+
+@keyframes livePulse {
+  0% {
+    transform: scale(0.9);
+    box-shadow: 0 0 0 0 rgb(74 222 128 / 0.45);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 10px rgb(74 222 128 / 0);
+  }
+}
+
+@keyframes toastDropIn {
+  from {
+    opacity: 0;
+    transform: translateY(-14px) translateX(16px) scale(0.94);
+    filter: blur(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) translateX(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+@keyframes toastFadeOut {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.96);
+    filter: blur(8px);
+  }
+}
+
+@keyframes toastProgress {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0);
+  }
+}
+
+@keyframes toastOrbPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.95;
+  }
+  50% {
+    transform: scale(1.18);
+    opacity: 0.7;
+  }
+}
+
+@keyframes aiCalloutEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.96);
+    filter: blur(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+@keyframes aiCalloutFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes aiButtonPulse {
+  0% {
+    opacity: 0.65;
+    transform: scale(0.92);
+  }
+  70%, 100% {
+    opacity: 0;
+    transform: scale(1.2);
+  }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20%       { transform: translateX(-6px); }
+  40%       { transform: translateX(6px); }
+  60%       { transform: translateX(-4px); }
+  80%       { transform: translateX(4px); }
+}
+
+.ai-scroll::-webkit-scrollbar        { width: 6px; }
+.ai-scroll::-webkit-scrollbar-thumb  { background: #ffffff1a; border-radius: 999px; }

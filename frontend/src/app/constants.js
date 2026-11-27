@@ -1,0 +1,6 @@
+export const PLAYER_STORAGE_KEY = 'slitherlink_player'
+export const AUTH_USER_STORAGE_KEY = 'slitherlink_auth_user'
+export const BOARD_THEME_STORAGE_KEY = 'slitherlink_board_theme'
+export const WIN_DISMISSED_STORAGE_KEY = 'slitherlink_winDismissed'
+export const DEFAULT_BOARD_THEME = 'classic'
+export const DEFAULT_PLAYER = 'Anonymous'

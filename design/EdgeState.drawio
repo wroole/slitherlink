@@ -1,0 +1,44 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36" version="29.5.2">
+  <diagram name="Страница-1" id="2rP8XASsqgghEZpqCVOK">
+    <mxGraphModel dx="1426" dy="863" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="e9IqPlLMWZsz5AC_xSLA-14" edge="1" parent="1" source="e9IqPlLMWZsz5AC_xSLA-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="e9IqPlLMWZsz5AC_xSLA-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9IqPlLMWZsz5AC_xSLA-1" parent="1" style="ellipse;html=1;shape=endState;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="399" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="e9IqPlLMWZsz5AC_xSLA-11" edge="1" parent="1" source="e9IqPlLMWZsz5AC_xSLA-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;startArrow=block;startFill=1;" target="e9IqPlLMWZsz5AC_xSLA-9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="380" y="335" />
+              <mxPoint x="310" y="335" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9IqPlLMWZsz5AC_xSLA-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;" value="EMPTY" vertex="1">
+          <mxGeometry height="40" width="120" x="354" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="e9IqPlLMWZsz5AC_xSLA-3" edge="1" parent="1" source="e9IqPlLMWZsz5AC_xSLA-2" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=block;endSize=8;rounded=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;startArrow=classic;startFill=1;endFill=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="510" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9IqPlLMWZsz5AC_xSLA-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;" value="BLOCKED" vertex="1">
+          <mxGeometry height="40" width="120" x="450" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="e9IqPlLMWZsz5AC_xSLA-15" edge="1" parent="1" source="e9IqPlLMWZsz5AC_xSLA-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="e9IqPlLMWZsz5AC_xSLA-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9IqPlLMWZsz5AC_xSLA-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=40;" value="LINE" vertex="1">
+          <mxGeometry height="40" width="120" x="250" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="e9IqPlLMWZsz5AC_xSLA-12" parent="1" style="ellipse;html=1;shape=endState;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="399" y="460" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

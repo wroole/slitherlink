@@ -1,0 +1,12 @@
+*.iml
+.idea
+target
+*.mp4
+ai-assistant/.env
+target/
+node_modules/
+dist/
+__pycache__/
+.venv/
+venv/
+.env

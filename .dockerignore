@@ -1,0 +1,12 @@
+.git
+.github
+.idea
+target
+design
+frontend
+ai-assistant
+frontend/node_modules
+frontend/dist
+ai-assistant/__pycache__
+ai-assistant/.env
+*.mp4
